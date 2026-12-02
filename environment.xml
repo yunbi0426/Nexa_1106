@@ -12,6 +12,7 @@
   {
       if (nexacro.NexaLAP && nexacro.NexaLAP.init) {
           nexacro.NexaLAP.init();
+          console.log('Test!!!');
       }
   };
  ]]>
