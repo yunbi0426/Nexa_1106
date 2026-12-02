@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <FDL version="2.1">
-  <Form id="frmA" width="1050" height="736" titletext="Form Title">
+  <Form id="frmAAAa" width="1050" height="736" titletext="Form Title">
     <Layouts>
       <Layout width="1050" height="736">
-        <View id="Master" taborder="0" viewtype="Freeform" viewdataset="viewdataset" text="Master" left="10" top="10" right="10" bottom="10"/>
+        <View id="Master" taborder="0" viewtype="Freeform" viewdataset="viewdataset" text="Master" left="10" top="10" right="10" bottom="10">
+          <Layouts>
+            <Layout>
+              <Button id="Button00" left="284" top="129" taborder="0" width="120" height="50" text="Button00"/>
+            </Layout>
+          </Layouts>
+        </View>
       </Layout>
     </Layouts>
     <Script type="xscript5.1"><![CDATA[]]>
